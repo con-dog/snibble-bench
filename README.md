@@ -1,6 +1,6 @@
 # Summary
 
-> [!EXPERIMENT]
+> [!NOTE]
 > 🧪 IN-PROGRESS EXPERIMENT
 
 > [!WARNING]
